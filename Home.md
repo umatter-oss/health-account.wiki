@@ -3,8 +3,9 @@
 ## Preamble
 
 Welcome to the health account wiki, here are several documents about health account service.
+
+- Functional
 - Technical
-- Descriptive
 
 ## Requirements
 
