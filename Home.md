@@ -4,8 +4,8 @@
 
 Welcome to the health account wiki, here are several documents about health account service.
 
-- Functional
-- Technical
+- [Functional](https://github.com/umatter-oss/health-account/wiki/Functional)
+- [Technical](https://github.com/umatter-oss/health-account/wiki/Technical)
 
 ## Requirements
 
